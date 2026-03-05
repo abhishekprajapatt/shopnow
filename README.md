@@ -1,4 +1,4 @@
-# ShopNow
+# 🛒 ShopNow
 
 **ShopNow** is a full-stack e-commerce web application built with modern technologies available in both client and server folders. This project was developed as a portfolio piece to demonstrate proficiency in Java, Spring Boot, TypeScript, React, and cloud-native practices. It is purpose-built for showcasing to potential employers and for open source contributions.
 
