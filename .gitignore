@@ -1,0 +1,24 @@
+# Workspace-level gitignore for ShopNow
+
+# Environment files
+.env
+.env.local
+
+# Client build artifacts/node modules
+client/node_modules/
+client/dist/
+client/dist-ssr/
+
+# Server build artifacts
+server/target/
+server/.mvn/
+server/*.log
+server/application.properties.local
+server/application.properties
+
+# IDE / system files
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*~

@@ -1,0 +1,17 @@
+target/
+.mvn/
+.classpath
+.project
+.settings/
+.vscode/
+*.class
+*.jar
+*.log
+*.properties.bak
+application.properties.local
+.DS_Store
+*.swp
+*.swo
+*~
+.idea/
+*.iml
